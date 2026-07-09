@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background-color: #fcfbfa; /* Warm off-white background */
+  font-family: 'Inter', 'SF Pro Display', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Microscopic mycelium subtle grid texture */
+.mycelium-grid {
+  background-image: radial-gradient(#1f293706 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Elegant, non-neon nutrient flowing pulse animation through curves */
+@keyframes nutrient-flow {
+  from {
+    stroke-dashoffset: 20;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.react-flow__edge-path {
+  stroke: #e3eae5 !important;
+  stroke-width: 2px !important;
+}
+
+.react-flow__edge.running .react-flow__edge-path {
+  stroke: #4c6e58 !important;
+  stroke-dasharray: 5, 5;
+  animation: nutrient-flow 1s linear infinite;
+}
